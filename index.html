@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-i18n-key="page_title">
+      Chord Progression Manager - コード進行管理アプリ
+    </title>
+    <meta
+      name="description"
+      data-i18n-key="meta_description"
+      content="Chord Progression Managerは、コード進行を自在に組み立て、シンセサイザーで試聴し、AIと一緒に音楽制作を楽しめるiOSアプリです。"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <nav class="nav-container">
+        <div class="nav-logo">
+          <h1 data-i18n-key="app_name">Chord Progression Manager</h1>
+        </div>
+        <ul class="nav-menu">
+          <li><a href="#features" data-i18n-key="nav_features">機能</a></li>
+          <li>
+            <a href="#screenshots" data-i18n-key="nav_screenshots"
+              >スクリーンショット</a
+            >
+          </li>
+          <li>
+            <a href="#download" data-i18n-key="nav_download">ダウンロード</a>
+          </li>
+          <li>
+            <a href="#privacy" data-i18n-key="nav_privacy">プライバシー</a>
+          </li>
+          <li>
+            <a href="#contact" data-i18n-key="nav_contact">お問い合わせ</a>
+          </li>
+        </ul>
+        <div class="language-switcher">
+          <button class="lang-btn active" data-lang="ja">日本語</button>
+          <span class="lang-separator">|</span>
+          <button class="lang-btn" data-lang="en">English</button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-container">
+        <div class="hero-content">
+          <h2 class="hero-title">
+            <span data-i18n-key="hero_title_line1">コード進行を、</span><br />
+            <span data-i18n-key="hero_title_line2">自由に奏でる</span>
+          </h2>
+          <p class="hero-description" data-i18n-key="hero_description">
+            Chord Progression
+            Managerは、コード進行を直感的に組み立て、シンセサイザーで試聴し、AIと一緒に音楽制作を楽しめるiOSアプリです。
+          </p>
+          <div class="hero-buttons">
+            <a
+              href="#download"
+              class="btn btn-white"
+              data-i18n-key="hero_download_button"
+              >App Storeでダウンロード</a
+            >
+            <a
+              href="#features"
+              class="btn btn-outline"
+              data-i18n-key="hero_features_button"
+              >機能を見る</a
+            >
+          </div>
+        </div>
+        <div class="hero-image">
+          <div class="app-icon-placeholder">
+            <img
+              src="images/icon.png"
+              alt="CPM icon"
+              class="app-icon-image"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+      <div class="container">
+        <h2 class="section-title" data-i18n-key="features_title">主な機能</h2>
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">
+              <div class="icon-placeholder">🎹</div>
+            </div>
+            <h3 data-i18n-key="feature_builder_title">コード進行ビルダー</h3>
+            <p data-i18n-key="feature_builder_text">
+              ルート音・コードタイプ・テンションを選ぶだけでコードを生成。直感的な操作でコード進行を組み立てられます。
+            </p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <div class="icon-placeholder">🔊</div>
+            </div>
+            <h3 data-i18n-key="feature_synth_title">シンセサイザー再生</h3>
+            <p data-i18n-key="feature_synth_text">
+              タップ一つでコードをリアルタイム試聴。テンポを自由に設定して、実際の演奏感覚でサウンドを確認できます。
+            </p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <div class="icon-placeholder">📁</div>
+            </div>
+            <h3 data-i18n-key="feature_save_title">進行の保存・管理</h3>
+            <p data-i18n-key="feature_save_text">
+              作成したコード進行を名前を付けて保存。複数の進行をライブラリとして整理し、いつでも呼び出せます。
+            </p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <div class="icon-placeholder">🤖</div>
+            </div>
+            <h3 data-i18n-key="feature_ai_title">AIチャット</h3>
+            <p data-i18n-key="feature_ai_text">
+              音楽AIアシスタントとチャットして、コード進行のアイデアや音楽理論のアドバイスをもらえます。提案されたコード進行はワンタップで取り込み可能。
+            </p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <div class="icon-placeholder">🎼</div>
+            </div>
+            <h3 data-i18n-key="feature_voicing_title">ボイシングエディタ</h3>
+            <p data-i18n-key="feature_voicing_text">
+              ピアノロールで各ノートをドラッグして、コードのボイシングを自由にカスタマイズ。理想のサウンドを追求できます。
+            </p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <div class="icon-placeholder">🎵</div>
+            </div>
+            <h3 data-i18n-key="feature_transpose_title">キートランスポーズ</h3>
+            <p data-i18n-key="feature_transpose_text">
+              コード進行全体を半音単位でキー変更。異なるキーでの演奏や移調も瞬時に対応できます。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screenshots Section -->
+    <section class="screenshots" id="screenshots">
+      <div class="container">
+        <h2 class="section-title" data-i18n-key="screenshots_title">
+          スクリーンショット
+        </h2>
+        <div class="screenshots-grid">
+          <div class="screenshot-item">
+            <div class="screenshot-placeholder">
+              <img
+                data-src-ja="images/chord.png"
+                data-src-en="images/chord.png"
+                src="images/chord.png"
+                alt="コード画面"
+                class="screenshot-image lazy"
+                onerror="
+                  this.style.display = 'none';
+                  this.parentElement.querySelector(
+                    '.screenshot-fallback',
+                  ).style.display = 'flex';
+                "
+              />
+              <div class="screenshot-fallback" style="display: none">
+                <span data-i18n-key="screenshots_chord_title">コード画面</span>
+              </div>
+            </div>
+            <h3 data-i18n-key="screenshots_chord_title">コード画面</h3>
+            <p data-i18n-key="screenshots_chord_text">
+              コードを追加・並び替え・再生
+            </p>
+          </div>
+          <div class="screenshot-item">
+            <div class="screenshot-placeholder">
+              <img
+                data-src-ja="images/chord_panel.png"
+                data-src-en="images/chord_panel.png"
+                src="images/chord_panel.png"
+                alt="コードパネル"
+                class="screenshot-image lazy"
+                onerror="
+                  this.style.display = 'none';
+                  this.parentElement.querySelector(
+                    '.screenshot-fallback',
+                  ).style.display = 'flex';
+                "
+              />
+              <div class="screenshot-fallback" style="display: none">
+                <span data-i18n-key="screenshots_panel_title"
+                  >コードパネル</span
+                >
+              </div>
+            </div>
+            <h3 data-i18n-key="screenshots_panel_title">コードパネル</h3>
+            <p data-i18n-key="screenshots_panel_text">直感的なコード生成UI</p>
+          </div>
+          <div class="screenshot-item">
+            <div class="screenshot-placeholder">
+              <img
+                data-src-ja="images/progressions.png"
+                data-src-en="images/progressions.png"
+                src="images/progressions.png"
+                alt="進行一覧"
+                class="screenshot-image lazy"
+                onerror="
+                  this.style.display = 'none';
+                  this.parentElement.querySelector(
+                    '.screenshot-fallback',
+                  ).style.display = 'flex';
+                "
+              />
+              <div class="screenshot-fallback" style="display: none">
+                <span data-i18n-key="screenshots_list_title">進行一覧</span>
+              </div>
+            </div>
+            <h3 data-i18n-key="screenshots_list_title">進行一覧</h3>
+            <p data-i18n-key="screenshots_list_text">
+              保存した進行をライブラリで管理
+            </p>
+          </div>
+          <div class="screenshot-item">
+            <div class="screenshot-placeholder">
+              <img
+                data-src-ja="images/ai_chat.png"
+                data-src-en="images/ai_chat.png"
+                src="images/ai_chat.png"
+                alt="AIチャット"
+                class="screenshot-image lazy"
+                onerror="
+                  this.style.display = 'none';
+                  this.parentElement.querySelector(
+                    '.screenshot-fallback',
+                  ).style.display = 'flex';
+                "
+              />
+              <div class="screenshot-fallback" style="display: none">
+                <span data-i18n-key="screenshots_chat_title">AIチャット</span>
+              </div>
+            </div>
+            <h3 data-i18n-key="screenshots_chat_title">AIチャット</h3>
+            <p data-i18n-key="screenshots_chat_text">
+              AIと音楽について話し合う
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download Section -->
+    <section class="download" id="download">
+      <div class="container">
+        <h2 class="section-title" data-i18n-key="download_title">
+          ダウンロード
+        </h2>
+        <div class="download-content">
+          <div class="download-info">
+            <h3 data-i18n-key="download_heading">
+              App Storeで今すぐダウンロード
+            </h3>
+            <p data-i18n-key="download_subheading">
+              iOS 26.0以降に対応しています。
+            </p>
+            <a
+              href="#"
+              class="app-store-placeholder"
+              data-i18n-key="download_button"
+              >App Storeでダウンロード</a
+            >
+          </div>
+          <div class="download-requirements">
+            <h4 data-i18n-key="download_requirements_title">システム要件</h4>
+            <ul>
+              <li data-i18n-key="download_requirements_ios">iOS 26.0以降</li>
+              <li data-i18n-key="download_requirements_devices">iPhone対応</li>
+              <li data-i18n-key="download_requirements_price">
+                無料ダウンロード
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Privacy Section -->
+    <section class="privacy" id="privacy">
+      <div class="container">
+        <h2 class="section-title" data-i18n-key="privacy_title">
+          プライバシーポリシー
+        </h2>
+        <div class="privacy-content">
+          <h3 data-i18n-key="privacy_handling_heading">
+            個人情報の取り扱いについて
+          </h3>
+          <p data-i18n-key="privacy_handling_text">
+            Chord Progression
+            Managerは、ユーザーのプライバシーを尊重し、個人情報の保護に努めています。
+          </p>
+
+          <h4 data-i18n-key="privacy_collect_heading">収集する情報</h4>
+          <p data-i18n-key="privacy_collect_text">
+            アプリ自体が個人情報を収集することはありません。AIチャット機能をご利用の場合、入力したメッセージはOpenAI等の外部サービスに送信されます。
+          </p>
+
+          <h4 data-i18n-key="privacy_storage_heading">情報の保存</h4>
+          <p data-i18n-key="privacy_storage_text">
+            コード進行・お気に入りコード・各種設定はすべてデバイス内にローカル保存され、当方のサーバーには送信されません。
+          </p>
+
+          <h4 data-i18n-key="privacy_ai_heading">AIチャットについて</h4>
+          <p data-i18n-key="privacy_ai_text">
+            AIチャット機能の利用にはOpenAIのAPIキーが必要です。メッセージはOpenAIのサーバーに送信されます。詳しくはOpenAIのプライバシーポリシーをご参照ください。
+          </p>
+
+          <h4 data-i18n-key="privacy_sharing_heading">第三者との共有</h4>
+          <p data-i18n-key="privacy_sharing_text">
+            当方がユーザーの情報を第三者と共有することはありません。
+          </p>
+
+          <h4 data-i18n-key="privacy_contact_heading">お問い合わせ</h4>
+          <p>
+            <span data-i18n-key="privacy_contact_text_before"
+              >プライバシーポリシーに関するご質問は、</span
+            ><a href="#contact" data-i18n-key="privacy_contact_link"
+              >お問い合わせ</a
+            ><span data-i18n-key="privacy_contact_text_after"
+              >までご連絡ください。</span
+            >
+          </p>
+
+          <p class="privacy-update" data-i18n-key="privacy_update">
+            最終更新: 2026年4月
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <h2 class="section-title" data-i18n-key="contact_title">
+          お問い合わせ
+        </h2>
+        <div class="contact-content">
+          <p data-i18n-key="contact_intro">
+            アプリに関するご質問、バグ報告、機能要望などがございましたら、お気軽にお問い合わせください。
+          </p>
+          <div class="contact-methods">
+            <div class="contact-method">
+              <h3 data-i18n-key="contact_email_heading">📧 メール</h3>
+              <p>
+                <a href="mailto:angocat215@gmail.com">angocat215@gmail.com</a>
+              </p>
+            </div>
+            <div class="contact-method">
+              <h3 data-i18n-key="contact_bug_heading">🐛 バグ報告</h3>
+              <p data-i18n-key="contact_bug_text">
+                アプリ内の不具合や問題を発見された場合は、上記メールアドレスまで詳細をお送りください。
+              </p>
+            </div>
+            <div class="contact-method">
+              <h3 data-i18n-key="contact_feature_heading">💡 機能要望</h3>
+              <p data-i18n-key="contact_feature_text">
+                新しい機能のご要望もお待ちしています。ユーザーの皆様の声を大切にしています。
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-bottom">
+          <p data-i18n-key="footer_copyright">
+            © 2026 Chord Progression Manager. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
